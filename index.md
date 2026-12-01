@@ -5,9 +5,9 @@ in_menu: true
 ---
 # Bienvenue !
 
-Je suis **Mathilde Saliou**, journaliste et autrice. J'étudie les effets des technologies sur la société et la manière dont cette dernière modèle les innovations en cours. Dit autrement, je couvre des thématiques sociales, économiques et politiques liées à la tech, à l'information, ainsi qu'aux inégalités présentes dans les médias et les mondes connectés.
+Je suis **Mathilde Saliou**, journaliste et autrice. J'étudie les effets des technologies sur la société et la manière dont cette dernière modèle les innovations en cours. Dit autrement, je couvre des thématiques sociales, économiques et politiques liées à la tech, à l'information, ainsi qu'aux inégalités présentes dans les médias et les mondes connectés. 
 
-Adepte de vulgarisation et soucieuse des questions d’éducation aux médias et à l’information (EMI), je réfléchis aux formats les mieux à même de transmettre des connaissances en fonction des publics visés et je partage des outils [dans ma newsletter Technoculture](https://technoculture.kessel.media?source_type=social_network). Pour vous abonner :
+Pour suivre mes travaux, abonnez-vous [à ma newsletter Technoculture](https://technoculture.kessel.media?source_type=social_network) :
 
 <iframe
   src="https://technoculture.kessel.media/iframe"
@@ -18,7 +18,11 @@ Adepte de vulgarisation et soucieuse des questions d’éducation aux médias et
 >
 </iframe>
 
-Je travaille principalement pour [Next](https://next.ink/public-profile/?id=54), où j'ai lancé le podcast [Entre la chaise et le clavier](https://next.ink/podcasts/) et les séries [Algorithmique](https://next.ink/podcast/algorithmique-next-lance-son-premier-podcast/) (sur les enjeux de l'IA) et [Écosystème](https://next.ink/podcast/next-lance-ecosysteme-une-nouvelle-serie-audio-sur-les-enjeux-environnementaux-du-numerique/) (sur les enjeux environnementaux du numérique). J'interviens aussi [dans d'autres médias](https://mathildesaliou.com/portfolio.html) comme the Guardian, Alternatives Économiques, 20 Minutes, Slate, Synth ou encore La Déferlante. Il m'arrive aussi de [donner des conférences](https://mathildesaliou.com/evenements.html) pour parler de technologies, de médias et d'inégalités et de donner des formations à l'autodéfense numérique.
+Je travaille principalement pour [Next](https://next.ink/public-profile/?id=54), où j'ai lancé le podcast [Entre la chaise et le clavier](https://next.ink/podcasts/) et les séries [Algorithmique](https://next.ink/podcast/algorithmique-next-lance-son-premier-podcast/) (sur les enjeux de l'IA) et [Écosystème](https://next.ink/podcast/next-lance-ecosysteme-une-nouvelle-serie-audio-sur-les-enjeux-environnementaux-du-numerique/) (sur les enjeux environnementaux du numérique). J'interviens aussi [dans d'autres médias](https://mathildesaliou.com/portfolio.html) comme the Guardian, Alternatives Économiques, 20 Minutes, Slate, Synth ou encore La Déferlante. 
+
+Il m'arrive aussi de [donner des conférences](https://mathildesaliou.com/evenements.html) pour parler de technologies, de médias et d'inégalités, de donner des formations à l'autodéfense numérique, ou encore de répondre [aux médias qui le souhaitent](https://mathildesaliou.com/presse.html) sur ces divers sujets. 
+
+J'ai publié plusieurs ouvrages. En 2026, j'ai participé au livre [La Grande Évasion](https://mathildesaliou.com/et%20aussi.html), qui revient sur la rébellion du [collectif États généreux](https://etats-genereux.fr/).
 
 Mon livre **L'Envers de la Tech, ce que le numérique fait au monde** a été publié aux [éditions Les Pérégrines](https://editionslesperegrines.fr/products/lenvers-de-la-tech-ce-que-le-numerique-fait-au-monde) en octobre 2025. Le précédent,  **Technoféminisme, comment le numérique aggrave les inégalités** a été publié en février 2023 [aux éditions Grasset](https://www.grasset.fr/livres/technofeminisme-9782246828822).
 
