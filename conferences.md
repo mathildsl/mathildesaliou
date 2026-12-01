@@ -3,18 +3,6 @@ title: "Conférences"
 order: 5
 in_menu: true
 ---
-<p class="encart">Je donne des conférences, des formations et je participe à des table-rondes sur mes sujets d'expertise. Pour toutes questions, n'hésitez pas à <a href="https://mathildesaliou.com/contact.html">m'écrire</a>. Si vous souhaitez que je vienne parler de <a href="https://editionslesperegrines.fr/products/lenvers-de-la-tech-ce-que-le-numerique-fait-au-monde">l'Envers de la Tech</a> près de chez vous, c'est aussi possible : le plus simple est d'en discuter avec votre libraire ou votre bibliothécaire.</p>
-
-_I give talks, run training sessions and take part in panel discussions on my areas of expertise. If you have any questions, feel free to [get in touch](https://mathildesaliou.com/contact.html)._
-
-## À venir
-
-Table ronde "Nommer les masculinismes et protéger la jeunesse. Quels leviers d'actions pour l'égalité ?", Auditorium du conservatoire Paul Dukas, Paris 12e, 23 novembre 2026 ([Informations](https://mairie12.paris.fr/pages/le-25-novembre-2026-journee-contre-les-violences-faites-aux-femmes-dans-le-12e-37198)).
-
-Conférence "Le genre dans l’espace public numérique : un enjeu démocratique", Université populaire d'Arcueil, Espace Jean Vilar, 24 novembre 2026 ([Informations](https://www.arcueil.fr/demarches-et-services/culture/universite-populaire-darcueil/))
-
-Table ronde "Un numérique responsable est-il vraiment possible ?", Bibliothèque Maguerite Yourcenar, Paris 15e, 26 novembre 2026 ([Informations](https://www.paris.fr/evenements/un-numerique-responsable-est-il-vraiment-possible-124268))
-
 ## Formations
 
 Autodéfense numérique ([fanzine récapitulatif](https://drive.google.com/file/d/1bRpE9bU_jo8q4btFEBLg7dqT-R8_IAt4/view?usp=sharing) ([par ici pour les consignes de pliage](https://www.lumen.dignelesbains.fr/wp-content/uploads/sites/4/2020/05/tutoriel-fanzine.pdf)))
